@@ -1,5 +1,5 @@
 context:
-  version: "0.4.5"
+  version: "0.4.6"
 
 package:
   name: gputaskman
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/g/gputaskman/gputaskman-${{ version }}.tar.gz
-  sha256: 61461d2ff075972e7b2f415cc613d971d66b7022d6a6b9241017de8ff1e36249
+  sha256: d2ffff693d61bfacf0e2f95a7157eb2defa76b24f4db55ac2d078c4feae4b321
 
 build:
   number: 0
